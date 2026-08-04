@@ -4,4 +4,4 @@ BST Student Records Management System is a Python-based desktop application that
 
 ## Contributors
 
-Saanvi 
+Saanvi G
