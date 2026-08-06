@@ -1,5 +1,5 @@
 ## About
-BST Student Records Management System is a Python-based desktop application that uses a Binary Search Tree (BST) to store and manage student records efficiently. Each student record is organized using the PRN (Permanent Registration Number) as the BST key, enabling fast insertion, search, deletion, and retrieval operations.
+BST Student Records Management System is a Python-based desktop application that uses a Binary Search Tree (BST) to efficiently store and manage student records. Each record is indexed using the Permanent Registration Number (PRN), allowing fast insertion, searching, deletion, and retrieval of records.
 
 
 ## Contributors
